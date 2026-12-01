@@ -14,7 +14,7 @@ fn main() {
 
     }
     // println!("Leitura\n{:?}", vec_nbr);
-    println!("Leitura\n{:?}", tabela);
+    // println!("Leitura\n{:?}", tabela);
 
     // Just learning to sort, please iognore this chunk
     // vec_nbr.sort_unstable();
@@ -24,14 +24,14 @@ fn main() {
     let mut pares: Vec<(i32, i32)> = tabela.into_iter().collect();
     pares.sort_by_key(|&(_chave, valor)| valor| valor);
     pares.reverse();
-    println!("\nOrdenado:\n{:?}", pares);
+    // println!("\nOrdenado:\n{:?}", pares);
 
-    println!("\n{} x {} x {} = {}",
-        pares[0].0,
-        pares[1].0,
-        pares[2].0,
+    // print!("\n{} x {} x {} = ",
+    //     pares[0].0,
+    //     pares[1].0,
+    //     pares[2].0
+    // );
+        println!("{}",
         pares[0].0 * pares[1].0 * pares[2].0
-    
-    
     );
 }
