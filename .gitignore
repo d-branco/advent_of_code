@@ -57,3 +57,7 @@ dkms.conf
 # Other
 *notes.md
 *sync*
+
+# 2026
+2026/target/
+2026/input/day*.txt
