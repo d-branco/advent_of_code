@@ -1,7 +1,9 @@
-// (DAY=01P1; ls ./src/bin/day$DAY.rs | entr -cs "RUSTFLAGS=\"-D warnings\" cargo run --bin day$DAY -- input/day$DAY.example && cargo run --bin day$DAY -- input/day$DAY")
+// (DAY=01; ls ./src/bin/day$DAY.rs | entr -cs "RUSTFLAGS=\"-D warnings\" cargo run --bin day$DAY -- input/day$DAY.example && cargo run --bin day$DAY -- input/day$DAY")
 
 fn main() {
-    let entrada = std::fs::read_to_string(std::env::args().nth(1).unwrap()).unwrap();
+    let entrada = std::fs::read_to_string(
+        std::env::args().nth(1).unwrap()
+    ).unwrap();
     // let mut vec_nbr = Vec::new();
 
     let mut tabela: std::collections::HashMap<i32, i32>
@@ -27,6 +29,18 @@ fn main() {
     // println!("\nOrdenado:\n{:?}", pares);
 
     // print!("\n{} x {} x {} = ",
+    //     pares[0].0,
+    //     pares[1].0,
+    //     pares[2].0
+    // );
+        println!("{}",
+        pares[0].0 * pares[1].0 * pares[2].0
+    );
+
+    // /////////////////////////////////////////////////////////// HALF POINT //
+
+    pares.reverse();
+    //     print!("\n{} x {} x {} = ",
     //     pares[0].0,
     //     pares[1].0,
     //     pares[2].0
